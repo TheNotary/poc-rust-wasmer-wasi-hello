@@ -2,7 +2,7 @@
 
 ## Build
 
-Bash only supports wasi, not wasix!
+Bash only supports wasi, not wasix! (this repo works)
 
 ```
 rustup target add wasm32-wasip1
